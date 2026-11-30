@@ -36,21 +36,21 @@ My Portfolio
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                279 commits         █████████████████░░░░░░░░   69.40 % 
-🌆 Daytime                40 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   09.95 % 
-🌃 Evening                39 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   09.70 % 
-🌙 Night                  44 commits          ███░░░░░░░░░░░░░░░░░░░░░░   10.95 % 
+🌞 Morning                305 commits         ██████████████████░░░░░░░   71.26 % 
+🌆 Daytime                40 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   09.35 % 
+🌃 Evening                39 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   09.11 % 
+🌙 Night                  44 commits          ███░░░░░░░░░░░░░░░░░░░░░░   10.28 % 
 ```
 📅 **I'm Most Productive on Wednesday** 
 
 ```text
-Monday                   72 commits          ████░░░░░░░░░░░░░░░░░░░░░   17.91 % 
-Tuesday                  14 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   03.48 % 
-Wednesday                177 commits         ███████████░░░░░░░░░░░░░░   44.03 % 
-Thursday                 7 commits           ░░░░░░░░░░░░░░░░░░░░░░░░░   01.74 % 
-Friday                   55 commits          ███░░░░░░░░░░░░░░░░░░░░░░   13.68 % 
-Saturday                 43 commits          ███░░░░░░░░░░░░░░░░░░░░░░   10.70 % 
-Sunday                   34 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   08.46 % 
+Monday                   74 commits          ████░░░░░░░░░░░░░░░░░░░░░   17.29 % 
+Tuesday                  14 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   03.27 % 
+Wednesday                193 commits         ███████████░░░░░░░░░░░░░░   45.09 % 
+Thursday                 7 commits           ░░░░░░░░░░░░░░░░░░░░░░░░░   01.64 % 
+Friday                   57 commits          ███░░░░░░░░░░░░░░░░░░░░░░   13.32 % 
+Saturday                 47 commits          ███░░░░░░░░░░░░░░░░░░░░░░   10.98 % 
+Sunday                   36 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   08.41 % 
 ```
 
 

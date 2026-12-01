@@ -19,7 +19,7 @@ My Portfolio
 </a>
 
  <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-22%20hrs%2056%20mins-blue?style=social)
+![Code Time](http://img.shields.io/badge/Code%20Time-23%20hrs%2011%20mins-blue?style=social)
 
 **🐱 My GitHub Data** 
 
@@ -36,21 +36,21 @@ My Portfolio
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                305 commits         ██████████████████░░░░░░░   71.26 % 
-🌆 Daytime                40 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   09.35 % 
-🌃 Evening                39 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   09.11 % 
-🌙 Night                  44 commits          ███░░░░░░░░░░░░░░░░░░░░░░   10.28 % 
+🌞 Morning                443 commits         ████████████████████░░░░░   78.27 % 
+🌆 Daytime                40 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   07.07 % 
+🌃 Evening                39 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   06.89 % 
+🌙 Night                  44 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   07.77 % 
 ```
 📅 **I'm Most Productive on Wednesday** 
 
 ```text
-Monday                   74 commits          ████░░░░░░░░░░░░░░░░░░░░░   17.29 % 
-Tuesday                  14 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   03.27 % 
-Wednesday                193 commits         ███████████░░░░░░░░░░░░░░   45.09 % 
-Thursday                 7 commits           ░░░░░░░░░░░░░░░░░░░░░░░░░   01.64 % 
-Friday                   57 commits          ███░░░░░░░░░░░░░░░░░░░░░░   13.32 % 
-Saturday                 47 commits          ███░░░░░░░░░░░░░░░░░░░░░░   10.98 % 
-Sunday                   36 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   08.41 % 
+Monday                   104 commits         █████░░░░░░░░░░░░░░░░░░░░   18.37 % 
+Tuesday                  14 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   02.47 % 
+Wednesday                265 commits         ████████████░░░░░░░░░░░░░   46.82 % 
+Thursday                 7 commits           ░░░░░░░░░░░░░░░░░░░░░░░░░   01.24 % 
+Friday                   66 commits          ███░░░░░░░░░░░░░░░░░░░░░░   11.66 % 
+Saturday                 65 commits          ███░░░░░░░░░░░░░░░░░░░░░░   11.48 % 
+Sunday                   45 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   07.95 % 
 ```
 
 
@@ -58,13 +58,14 @@ Sunday                   36 commits          ██░░░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-Java                     53 mins             █████████████████████████   100.00 % 
+Java                     53 mins             ████████████████████░░░░░   79.09 % 
+C                        14 mins             █████░░░░░░░░░░░░░░░░░░░░   20.91 % 
 
 🔥 Editors: 
-Neovim                   53 mins             █████████████████████████   100.00 % 
+Neovim                   1 hr 7 mins         █████████████████████████   100.00 % 
 
 💻 Operating System: 
-WSL                      53 mins             █████████████████████████   100.00 % 
+WSL                      1 hr 7 mins         █████████████████████████   100.00 % 
 ```
 
 

@@ -23,34 +23,34 @@ My Portfolio
 
 **🐱 My GitHub Data** 
 
-> 📦 34.6 kB Used in GitHub's Storage 
+> 📦 43.9 kB Used in GitHub's Storage 
  > 
-> 🏆 176 Contributions in the Year 2026
+> 🏆 187 Contributions in the Year 2026
  > 
 > 💼 Opted to Hire
  > 
-> 📜 7 Public Repositories 
+> 📜 8 Public Repositories 
  > 
 > 🔑 0 Private Repositories 
  > 
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                98 commits          ██████████░░░░░░░░░░░░░░░   41.53 % 
-🌆 Daytime                53 commits          ██████░░░░░░░░░░░░░░░░░░░   22.46 % 
-🌃 Evening                39 commits          ████░░░░░░░░░░░░░░░░░░░░░   16.53 % 
-🌙 Night                  46 commits          █████░░░░░░░░░░░░░░░░░░░░   19.49 % 
+🌞 Morning                106 commits         ███████████░░░░░░░░░░░░░░   43.09 % 
+🌆 Daytime                55 commits          ██████░░░░░░░░░░░░░░░░░░░   22.36 % 
+🌃 Evening                39 commits          ████░░░░░░░░░░░░░░░░░░░░░   15.85 % 
+🌙 Night                  46 commits          █████░░░░░░░░░░░░░░░░░░░░   18.70 % 
 ```
 📅 **I'm Most Productive on Wednesday** 
 
 ```text
-Monday                   65 commits          ███████░░░░░░░░░░░░░░░░░░   27.54 % 
-Tuesday                  17 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   07.20 % 
-Wednesday                67 commits          ███████░░░░░░░░░░░░░░░░░░   28.39 % 
-Thursday                 7 commits           █░░░░░░░░░░░░░░░░░░░░░░░░   02.97 % 
-Friday                   42 commits          ████░░░░░░░░░░░░░░░░░░░░░   17.80 % 
-Saturday                 19 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   08.05 % 
-Sunday                   19 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   08.05 % 
+Monday                   65 commits          ███████░░░░░░░░░░░░░░░░░░   26.42 % 
+Tuesday                  17 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   06.91 % 
+Wednesday                67 commits          ███████░░░░░░░░░░░░░░░░░░   27.24 % 
+Thursday                 7 commits           █░░░░░░░░░░░░░░░░░░░░░░░░   02.85 % 
+Friday                   52 commits          █████░░░░░░░░░░░░░░░░░░░░   21.14 % 
+Saturday                 19 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   07.72 % 
+Sunday                   19 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   07.72 % 
 ```
 
 
@@ -58,14 +58,13 @@ Sunday                   19 commits          ██░░░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-Java                     53 mins             ████████████████████░░░░░   79.09 % 
-C                        14 mins             █████░░░░░░░░░░░░░░░░░░░░   20.91 % 
+C                        14 mins             █████████████████████████   100.00 % 
 
 🔥 Editors: 
-Neovim                   1 hr 7 mins         █████████████████████████   100.00 % 
+Neovim                   14 mins             █████████████████████████   100.00 % 
 
 💻 Operating System: 
-WSL                      1 hr 7 mins         █████████████████████████   100.00 % 
+WSL                      14 mins             █████████████████████████   100.00 % 
 ```
 
 

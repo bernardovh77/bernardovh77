@@ -19,7 +19,7 @@ My Portfolio
 </a>
 
  <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-23%20hrs%2011%20mins-blue?style=social)
+![Code Time](http://img.shields.io/badge/Code%20Time-23%20hrs%2056%20mins-blue?style=social)
 
 **🐱 My GitHub Data** 
 
@@ -58,13 +58,14 @@ Sunday                   19 commits          ██░░░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-C                        14 mins             █████████████████████████   100.00 % 
+Java                     45 mins             ███████████████████░░░░░░   76.19 % 
+C                        14 mins             ██████░░░░░░░░░░░░░░░░░░░   23.81 % 
 
 🔥 Editors: 
-Neovim                   14 mins             █████████████████████████   100.00 % 
+Neovim                   59 mins             █████████████████████████   100.00 % 
 
 💻 Operating System: 
-WSL                      14 mins             █████████████████████████   100.00 % 
+WSL                      59 mins             █████████████████████████   100.00 % 
 ```
 
 

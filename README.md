@@ -58,13 +58,13 @@ Sunday                   19 commits          ██░░░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-Java                     45 mins             █████████████████████████   100.00 % 
+Java                     11 mins             █████████████████████████   100.00 % 
 
 🔥 Editors: 
-Neovim                   45 mins             █████████████████████████   100.00 % 
+Neovim                   11 mins             █████████████████████████   100.00 % 
 
 💻 Operating System: 
-WSL                      45 mins             █████████████████████████   100.00 % 
+WSL                      11 mins             █████████████████████████   100.00 % 
 ```
 
 
